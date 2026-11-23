@@ -1,4 +1,3 @@
-```markdown
 # Contributing
 
 Contributions that improve clarity, correctness, examples, or exercises are welcome.
